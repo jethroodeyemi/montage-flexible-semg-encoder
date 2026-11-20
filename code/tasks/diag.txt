@@ -1,0 +1,116 @@
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_rtn --fold 9 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_x1e-5 --fold 9 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e-5
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1 --fold 9 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gm1e-3 --fold 9 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB5 --exp rv_diag_db5_gr1 --fold 9 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_rtn --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_rtn --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_x1e3 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --input-scale 1e3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB1 --exp rv_diag_db1_gm1e-3 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_rtn --fold 9 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1 --fold 9 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 0 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 1 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 2 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 3 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 4 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 5 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 6 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 7 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 8 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3
+rev_train.py --db DB2 --exp rv_diag_db2_gm1e-3 --fold 9 --epochs 50 --cal-epochs 30 --lr 4e-4 --cal-lr 3e-4 --max-train 200000 --splits std --seed 0 --norm gain_mean --ref-scale 1e-3

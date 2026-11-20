@@ -1,0 +1,2 @@
+rev_lda.py --db DB2_bw200 --exp rv_lda_db2_bw200 --splits std
+rev_lda.py --db DB2_bw100 --exp rv_lda_db2_bw100 --splits std

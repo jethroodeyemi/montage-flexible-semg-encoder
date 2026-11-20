@@ -1,0 +1,5 @@
+rev_lda.py --db DB1 --exp rv_lda_db1 --pooled --robust
+rev_lda.py --db DB2 --exp rv_lda_db2 --pooled --robust
+rev_lda.py --db DB5 --exp rv_lda_db5 --pooled --robust
+rev_lda.py --db DB1_nat --exp rv_lda_db1_nat --splits std
+rev_lda.py --db DB5_nat --exp rv_lda_db5_nat --splits std

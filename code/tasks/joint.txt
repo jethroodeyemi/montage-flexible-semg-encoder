@@ -1,0 +1,29 @@
+rev_joint.py --mode joint --group 0 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB1 --group 0 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB2 --group 0 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB5 --group 0 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode joint --group 1 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB1 --group 1 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB2 --group 1 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB5 --group 1 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode joint --group 2 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB1 --group 2 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB2 --group 2 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB5 --group 2 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode joint --group 3 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB1 --group 3 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB2 --group 3 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB5 --group 3 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode joint --group 4 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB1 --group 4 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB2 --group 4 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode dbonly --db DB5 --group 4 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB1 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB2 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB5 --exp rv_joint --seed 0 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB1 --exp rv_joint --seed 1 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB2 --exp rv_joint --seed 1 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB5 --exp rv_joint --seed 1 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB1 --exp rv_joint --seed 2 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB2 --exp rv_joint --seed 2 --lr 4e-4 --norm gain_mean --ref-scale 1
+rev_joint.py --mode lomo --db DB5 --exp rv_joint --seed 2 --lr 4e-4 --norm gain_mean --ref-scale 1
