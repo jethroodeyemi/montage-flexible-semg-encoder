@@ -1,0 +1,52 @@
+{
+ "encoder": {
+  "d_model": 256,
+  "layers": 4,
+  "parameters": 3312821,
+  "loss": "cross-entropy, label smoothing 0.1",
+  "optimizer": "AdamW, one-cycle schedule",
+  "epochs": 50,
+  "learning_rate": 0.0004,
+  "batch": 256,
+  "channel_masking_probability": 0.25,
+  "max_training_windows": 200000,
+  "rolling_normalization_variance_floor": 0.0001,
+  "seed": 0
+ },
+ "calibration": {
+  "epochs": 30,
+  "learning_rate": 0.0003,
+  "batch": 256,
+  "encoder_learning_rate_scale_scaled_fine_tuning": 0.1,
+  "steps_per_epoch": "floor(n_calibration_windows / 256) (last partial batch dropped)",
+  "same_settings_for_all_strategies": true
+ },
+ "ncm_classifier": {
+  "similarity": "cosine",
+  "class_means_from": "embeddings of the calibration windows (frozen encoder)"
+ },
+ "linear_probe": {
+  "trained": "head only, encoder frozen",
+  "initialization": "head trained on the training subjects"
+ },
+ "lda": {
+  "features_per_channel": [
+   "mean absolute value",
+   "root mean square",
+   "waveform length",
+   "zero crossings",
+   "slope sign changes"
+  ],
+  "classifier": "scikit-learn LinearDiscriminantAnalysis, solver svd, no shrinkage"
+ },
+ "windows": {
+  "length_samples_at_1kHz": 300,
+  "stride_samples": 150,
+  "rest_windows_kept": 0.15
+ },
+ "per_database_runs": {
+  "DB1": "exp_0044_ch5_db1",
+  "DB2": "exp_0046_ch5_db2",
+  "DB5": "exp_0045_ch5_db5"
+ }
+}

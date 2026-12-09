@@ -1,0 +1,381 @@
+{
+  "exp": "exp_0000_classical_db5_all",
+  "db": "DB5",
+  "model": "classical MAV/RMS/WL/ZC/SSC + LDA",
+  "protocol": "LOSO",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "per_fold": [
+    {
+      "fold": 0,
+      "subject": 1,
+      "zero_shot": {
+        "macro_f1": 0.1044,
+        "bal_acc": 0.1604,
+        "window_acc": 0.2685,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.155,
+        "bal_acc": 0.2075,
+        "window_acc": 0.2872,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.5167,
+        "bal_acc": 0.5566,
+        "window_acc": 0.4379,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.2156,
+        "bal_acc": 0.283,
+        "window_acc": 0.3144,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.7554,
+        "bal_acc": 0.7736,
+        "window_acc": 0.5427,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 1,
+      "subject": 2,
+      "zero_shot": {
+        "macro_f1": 0.1414,
+        "bal_acc": 0.2075,
+        "window_acc": 0.3116,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.1579,
+        "bal_acc": 0.2264,
+        "window_acc": 0.3254,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.6031,
+        "bal_acc": 0.6509,
+        "window_acc": 0.4625,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.2465,
+        "bal_acc": 0.3113,
+        "window_acc": 0.3495,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.7926,
+        "bal_acc": 0.8113,
+        "window_acc": 0.5497,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 2,
+      "subject": 3,
+      "zero_shot": {
+        "macro_f1": 0.1809,
+        "bal_acc": 0.2264,
+        "window_acc": 0.2954,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.2659,
+        "bal_acc": 0.3113,
+        "window_acc": 0.3277,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.7825,
+        "bal_acc": 0.7925,
+        "window_acc": 0.5375,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.315,
+        "bal_acc": 0.3774,
+        "window_acc": 0.3712,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.9421,
+        "bal_acc": 0.9434,
+        "window_acc": 0.6321,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 3,
+      "subject": 4,
+      "zero_shot": {
+        "macro_f1": 0.1302,
+        "bal_acc": 0.1698,
+        "window_acc": 0.2848,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.1565,
+        "bal_acc": 0.1887,
+        "window_acc": 0.2929,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.5841,
+        "bal_acc": 0.6321,
+        "window_acc": 0.437,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.1667,
+        "bal_acc": 0.1981,
+        "window_acc": 0.3054,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.7742,
+        "bal_acc": 0.8019,
+        "window_acc": 0.521,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 4,
+      "subject": 5,
+      "zero_shot": {
+        "macro_f1": 0.0751,
+        "bal_acc": 0.0943,
+        "window_acc": 0.2804,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.0814,
+        "bal_acc": 0.1038,
+        "window_acc": 0.2854,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.6061,
+        "bal_acc": 0.6226,
+        "window_acc": 0.4541,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.0945,
+        "bal_acc": 0.1132,
+        "window_acc": 0.2928,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.8245,
+        "bal_acc": 0.8396,
+        "window_acc": 0.5713,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 5,
+      "subject": 6,
+      "zero_shot": {
+        "macro_f1": 0.0736,
+        "bal_acc": 0.1226,
+        "window_acc": 0.2175,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.0958,
+        "bal_acc": 0.1509,
+        "window_acc": 0.2398,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.5471,
+        "bal_acc": 0.6038,
+        "window_acc": 0.4007,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.1646,
+        "bal_acc": 0.2358,
+        "window_acc": 0.2738,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.8164,
+        "bal_acc": 0.8396,
+        "window_acc": 0.5124,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 6,
+      "subject": 7,
+      "zero_shot": {
+        "macro_f1": 0.203,
+        "bal_acc": 0.2547,
+        "window_acc": 0.3135,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.23,
+        "bal_acc": 0.283,
+        "window_acc": 0.3288,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.4814,
+        "bal_acc": 0.5189,
+        "window_acc": 0.4238,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.2662,
+        "bal_acc": 0.3208,
+        "window_acc": 0.3436,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.6979,
+        "bal_acc": 0.7075,
+        "window_acc": 0.5323,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 7,
+      "subject": 8,
+      "zero_shot": {
+        "macro_f1": 0.1358,
+        "bal_acc": 0.1509,
+        "window_acc": 0.2838,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.1628,
+        "bal_acc": 0.1698,
+        "window_acc": 0.2906,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.5287,
+        "bal_acc": 0.566,
+        "window_acc": 0.456,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.1912,
+        "bal_acc": 0.2075,
+        "window_acc": 0.3109,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.8097,
+        "bal_acc": 0.8113,
+        "window_acc": 0.5572,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 8,
+      "subject": 9,
+      "zero_shot": {
+        "macro_f1": 0.173,
+        "bal_acc": 0.2736,
+        "window_acc": 0.3539,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.2194,
+        "bal_acc": 0.3208,
+        "window_acc": 0.3743,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.544,
+        "bal_acc": 0.5849,
+        "window_acc": 0.497,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.3045,
+        "bal_acc": 0.3868,
+        "window_acc": 0.4241,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.8151,
+        "bal_acc": 0.8302,
+        "window_acc": 0.6049,
+        "n_trials": 106
+      }
+    },
+    {
+      "fold": 9,
+      "subject": 10,
+      "zero_shot": {
+        "macro_f1": 0.0378,
+        "bal_acc": 0.066,
+        "window_acc": 0.2231,
+        "n_trials": 106
+      },
+      "kshot_1": {
+        "macro_f1": 0.0378,
+        "bal_acc": 0.066,
+        "window_acc": 0.2259,
+        "n_trials": 106
+      },
+      "kshot_1_targetonly": {
+        "macro_f1": 0.5986,
+        "bal_acc": 0.6415,
+        "window_acc": 0.4518,
+        "n_trials": 106
+      },
+      "kshot_3": {
+        "macro_f1": 0.0733,
+        "bal_acc": 0.1038,
+        "window_acc": 0.2421,
+        "n_trials": 106
+      },
+      "kshot_3_targetonly": {
+        "macro_f1": 0.7884,
+        "bal_acc": 0.8019,
+        "window_acc": 0.56,
+        "n_trials": 106
+      }
+    }
+  ],
+  "minutes": 4.6,
+  "zero_shot": {
+    "mean": 0.1255,
+    "std": 0.0501
+  },
+  "kshot_1": {
+    "mean": 0.1563,
+    "std": 0.0669
+  },
+  "kshot_3": {
+    "mean": 0.2038,
+    "std": 0.0777
+  },
+  "kshot_1_targetonly": {
+    "mean": 0.5792,
+    "std": 0.0783
+  },
+  "kshot_3_targetonly": {
+    "mean": 0.8016,
+    "std": 0.0588
+  }
+}

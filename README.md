@@ -2,8 +2,8 @@
 
 This repository holds the code and the exact run configurations behind the manuscript's results:
 preprocessing, training and evaluation of the proposed encoder and of every baseline under
-leave-one-subject-out (LOSO) cross-validation, and the EMG-EPN612 protocol. No data, results
-or model weights are included.
+leave-one-subject-out (LOSO) cross-validation, and the EMG-EPN612 protocol. No data or model
+weights are included; per-subject results are included only in `calibration_strategies/`.
 
 ## Requirements
 
@@ -181,3 +181,9 @@ python rev_epn.py --exp rv_epn --seed 0 --shard 0 --n-shards 6 --lr 4e-4 --epoch
 | `rev_train.py`, `rev_lda.py`, `rev_epn.py`, `rev_joint.py`, `rev_ssl.py`, `rev_complexity.py` | experiment runners |
 | `prep_ninapro.py`, `rev_prep_signal.py`, `rev_prep_epn.py` | preprocessing |
 | `tasks/*.txt` | run configuration of every experiment (one command per line) |
+
+## Calibration strategies
+
+`calibration_strategies/` holds the code, splits, settings, per-subject results and cost measurements
+of the comparison of four calibration strategies (NCM classifier, linear probe, scaled and full
+fine-tuning) on this encoder. See `calibration_strategies/README.md`.
